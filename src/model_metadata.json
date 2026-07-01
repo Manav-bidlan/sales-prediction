@@ -1,7 +1,7 @@
 {
-  "trained_at": "2026-06-07T23:34:57.869167",
-  "model_file": "f:\\Machine learning\\Sale_prediction\\src\\sales_prediction_model_v2.joblib",
-  "data_file": "f:\\Machine learning\\Sale_prediction\\src\\mock_kaggle.csv",
+  "trained_at": "2026-06-09T10:33:59.772597",
+  "model_file": "f:\\Machine learning\\Projects\\Sale_prediction\\src\\sales_prediction_model_v2.joblib",
+  "data_file": "f:\\Machine learning\\Projects\\Sale_prediction\\src\\mock_kaggle.csv",
   "n_train": 754,
   "n_test": 189,
   "test_period": {
@@ -41,7 +41,7 @@
     "max_depth": 5,
     "max_leaves": null,
     "min_child_weight": null,
-    "missing": NaN,
+    "missing": null,
     "monotone_constraints": null,
     "multi_strategy": null,
     "n_estimators": 500,
